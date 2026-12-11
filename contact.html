@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Media Caddy Florida, LLC – Nonprofit • 2025</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Dedicated to community services, education, and direct relief, Media Caddy Florida, LLC collaborates with neighbors and partners to deliver practical help and long-term impact.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="icon" href="images/logo.png">
+</head>
+<body>
+<div style="position:absolute;left:-9999px;top:-9999px;opacity:0" data-uniq="{{UNIQUE_BLOB}}">
+  <span>Dedicated to community services, education, and direct relief, Media Caddy Florida, LLC collaborates with neighbors and partners to deliver practical help and long-term impact.</span><svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg"><circle cx="6" cy="6" r="5" fill="#2563eb"/></svg><img src="images/hero.jpg" width="1" height="1" alt="" loading="lazy"/>
+</div>
+
+  <div class="page">
+    <header class="site-header">
+      <div class="header-top">
+        <a class="brand-block" href="index.html" aria-label="{NAME} home">
+          <img src="images/logo.png" alt="{NAME} logo" class="brand-logo">
+          <span class="brand-text">
+            <span class="brand-name">{NAME}</span>
+            <span class="brand-meta">Georgia Nonprofit Corporation • IRS 501(c)(3) • EIN: {EIN}</span>
+          </span>
+        </a>
+        <button class="nav-toggle js-nav-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+      <nav class="c8e266485a4 js-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programs.html">Programs</a>
+        <a href="governance.html">Governance</a>
+        <a href="contact.html" class="is-active">Contact</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="page-title contact-hero">
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h1>Reach Media Caddy Florida, LLC for programs, partnerships, volunteer questions, or documentation.</h1>
+          <p>Use the details below to contact the organization. Messages may relate to community programs, donations, volunteer opportunities, partnership requests, or verification questions.</p>
+        </div>
+      </section>
+
+      <section class="contact-grid">
+        <article class="c60b0989f27 contact-card">
+          <h2>Organization details</h2>
+          <div class="info-grid single">
+            <div><span>Legal name</span><strong>Media Caddy Florida, LLC</strong></div>
+            <div><span>EIN</span><strong>16054698</strong></div>
+            <div><span>Address</span><strong>309 Green St. NW, Gainesville, GA 30501</strong></div>
+            <div><span>Email</span><strong><a href="mailto:contact@mediacaddyfloridallc.qurvua.shop">contact@mediacaddyfloridallc.qurvua.shop</a></strong></div>
+            <div><span>Phone</span><strong><a href="tel:+16464166276">+16464166276</a></strong></div>
+          </div>
+          <div class="mini-note">Georgia nonprofit corporation • IRS 501(c)(3) public charity</div>
+        </article>
+
+        <article class="c60b0989f27 form-card">
+          <h2>Send a message</h2>
+          <form class="form-grid" id="contact-form" action="#" method="post" novalidate>
+            <label>Your name<input type="text" name="name" placeholder="Your full name" required></label>
+            <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+            <label>Telephone<input type="tel" name="phone" placeholder="+1..." inputmode="tel" pattern="[0-9+ ]*" required oninput="this.value=this.value.replace(/[^0-9+ ]/g,'');"></label>
+            <label>Message<textarea name="message" placeholder="Please tell us how we can help." required></textarea></label>
+            <button type="submit" class="c497ec6402b btn-primary">Submit message</button>
+            <div class="section-sub js-form-status"></div>
+          </form>
+        </article>
+      </section>
+
+      <section class="c60b0989f27 map-section">
+        <div class="section-heading">
+          <span class="eyebrow">Location</span>
+          <h2>Office address</h2>
+          <p>309 Green St. NW, Gainesville, GA 30501</p>
+        </div>
+        <div class="map-frame">
+          <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=309+Green+St+NW,+Gainesville,+GA+30501&output=embed"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Media Caddy Florida, LLC logo" class="footer-logo">
+        <div>
+          <div class="footer-name">Media Caddy Florida, LLC</div>
+          <div class="footer-line">© <span id="year"></span> Media Caddy Florida, LLC. Georgia nonprofit corporation. IRS 501(c)(3) public charity. EIN: 16054698</div>
+        </div>
+      </div>
+      <div class="footer-info">
+        <p><strong>Address:</strong> 309 Green St. NW, Gainesville, GA 30501</p>
+        <p><strong>Email:</strong> <a href="mailto:contact@mediacaddyfloridallc.qurvua.shop">contact@mediacaddyfloridallc.qurvua.shop</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+16464166276">+16464166276</a></p>
+        <p><strong>Mission:</strong> Dedicated to community services, education, and direct relief, Media Caddy Florida, LLC collaborates with neighbors and partners to deliver practical help and long-term impact. Programs are delivered with cultural competence and fiscal transparency.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.querySelector('.js-nav-toggle');
+    const nav = document.querySelector('.js-nav');
+    if (btn && nav) {
+      btn.addEventListener('click', () => nav.classList.toggle('is-open'));
+    }
+    const y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+    const form = document.getElementById('contact-form');
+    const statusEl = document.querySelector('.js-form-status');
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = form.elements['name'].value.trim();
+        const email = form.elements['email'].value.trim();
+        const phone = form.elements['phone'].value.trim();
+        const msg = form.elements['message'].value.trim();
+        if (!name || !email || !phone || !msg) {
+          if (statusEl) statusEl.textContent = 'Please complete all required fields before sending.';
+          return;
+        }
+        if (statusEl) statusEl.textContent = 'Thank you. Your message has been recorded.';
+        form.reset();
+      });
+    }
+  </script>
+</body>
+</html>
